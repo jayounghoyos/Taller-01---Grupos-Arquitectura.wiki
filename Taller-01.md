@@ -92,8 +92,6 @@
 
 ## **Actividad 3**
 
-### ¿Qué se hizo?
-
 En esta actividad aplicamos el principio de Inversión de Dependencias (DIP) para desacoplar la lógica de negocio del proyecto respecto al proveedor específico de IA.
 
 Antes, el servicio de productos estaba directamente conectado a **Gemma** como proveedor. Ahora:
@@ -278,7 +276,7 @@ class ProductUpdateView(LoginRequiredMixin, UpdateView):
 ```
 
 
-### ** BONO **
+### **BONO **
 Nueva funcionalidad: Reseñas de Productos (Reviews)
 
 ### ¿Qué hace?
