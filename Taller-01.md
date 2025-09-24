@@ -90,7 +90,7 @@
 * Implementar un gestor de secretos (Azure Key Vault, AWS Secrets Manager).
 
 
-### ** Actividad 3 **
+## **Actividad 3**
 
 ### ¿Qué se hizo?
 
