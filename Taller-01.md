@@ -2,7 +2,7 @@
 
 **Integrantes:** Juan Andrés Young, Isabela Mendoza
 
-### **Actividad 2**
+## **Actividad 2**
 
 ### 1. Usabilidad
 
