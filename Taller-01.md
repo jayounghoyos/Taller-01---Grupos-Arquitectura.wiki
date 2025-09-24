@@ -276,7 +276,7 @@ class ProductUpdateView(LoginRequiredMixin, UpdateView):
 ```
 
 
-### **BONO **
+## **BONO**
 Nueva funcionalidad: Reseñas de Productos (Reviews)
 
 ### ¿Qué hace?
