@@ -1,5 +1,3 @@
-**Taller-01---Grupo-Arquitectura **
-
 **Integrantes:** Juan Andrés Young, Isabela Mendoza
 
 ## **Actividad 2**
