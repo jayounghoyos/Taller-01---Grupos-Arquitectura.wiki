@@ -1,1 +1,1 @@
-.
+[Link taller que está en la otra pestaña de la WIKI](https://github.com/jayounghoyos/Taller-01---Grupos-Arquitectura/wiki/Home-Taller-01)
