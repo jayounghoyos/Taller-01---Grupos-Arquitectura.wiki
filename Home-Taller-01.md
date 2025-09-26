@@ -276,6 +276,7 @@ class ProductUpdateView(LoginRequiredMixin, UpdateView):
 
 ## **BONO**
 Nueva funcionalidad: Reseñas de Productos (Reviews)
+<img width="852" height="321" alt="image" src="https://github.com/user-attachments/assets/a32730b8-6121-4dff-85d8-9292785605b3" />
 
 ### ¿Qué hace?
 
